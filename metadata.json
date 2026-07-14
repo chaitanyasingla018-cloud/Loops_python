@@ -1,0 +1,6 @@
+{
+  "name": "Python Loops Guide",
+  "description": "An interactive, beautifully designed educational guide on Python loops, featuring clean tutorials, interactive code execution simulations, and structured practice exercises with instant feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
